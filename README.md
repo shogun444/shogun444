@@ -1,4 +1,4 @@
-# Hi, I'm Sayandip Roy 👋
+# Hi 👋
 
 **Design Engineer • Open Source Contributor**
 
