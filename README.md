@@ -9,9 +9,5 @@
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg"><img src="assets/stats-light.svg" alt="GitHub activity for shogun444: contributions and pull requests in the last 12 months with a weekly pulse, current and all-time streaks, recently merged pull requests in public repos, and language share. Refreshed every 6 hours." width="100%"></picture>
-</p>
-
-<p align="center">
   <a href="https://github.com/shogun444"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/c-github.webp"><img src="assets/light/c-github.webp" alt="GitHub: @shogun444" width="164"></picture></a><a href="https://x.com/shogunx444"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/c-x.webp"><img src="assets/light/c-x.webp" alt="X: @shogunx444" width="164"></picture></a>
 </p>
