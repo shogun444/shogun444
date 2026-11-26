@@ -5,11 +5,11 @@
 </p>
 
 <p align="center">
-  <a href="https://atreus-frontend.vercel.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/atreus.webp"><img src="assets/light/atreus.webp" alt="Atreus (Stellar Wallet): Wallet with ZK-ready payment links on Stellar. Send, receive, and swap with a clean interface. Highlights: Send, receive, and swap on Stellar, ZK-ready private payment links, Non-custodial wallet experience, Claim links with no wallet setup. Built with Next.js, TypeScript, Tailwind CSS and Rust / Soroban." width="100%"></picture></a>
+  <a href="https://atreus-frontend.vercel.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/atreus.webp"><img src="assets/light/atreus.webp" alt="Atreus (Stellar Wallet): Wallet with ZK-ready payment links on Stellar. Send, receive, and swap with a clean interface. Built with Next.js, TypeScript, Tailwind CSS and Rust / Soroban." width="100%"></picture></a>
 </p>
 
 <p align="center">
-  <a href="https://www.typingforge.me/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/typingforge.webp"><img src="assets/light/typingforge.webp" alt="TypingForge (Typing Trainer): Minimalist typing speed trainer built with precision for speed, accuracy, and consistency. Highlights: Words, Timed, Battle &amp; Drill modes, Distraction-free typing canvas, Live speed and accuracy feedback, Configurable session word counts. Built with Next.js, React, TypeScript and Tailwind CSS." width="100%"></picture></a>
+  <a href="https://www.typingforge.me/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/typingforge.webp"><img src="assets/light/typingforge.webp" alt="TypingForge (Typing Trainer): Minimalist typing speed trainer built with precision for speed, accuracy, and consistency. Built with Next.js, React, TypeScript and Tailwind CSS." width="100%"></picture></a>
 </p>
 
 <p align="center">
